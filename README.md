@@ -19,7 +19,7 @@ Year-by-year view: [maps/lmnp_alphaearth_change_by_year.svg](maps/lmnp_alphaeart
 - **Sand colour:** land outside the park, not analysed. **Pale blue:** Lake Malawi, with a thin blue line for the shoreline. A small "Where in Malawi?" map in the corner shows where the park sits in the country.
 - **Numbers on the edges of the map:** decimal latitude and longitude (for example -14.05 and 34.85), the same format Google Maps and phone navigation apps use.
 
-**What is a "hotspot cluster"?** It is a patch of neighbouring squares that all changed a lot (in the top 1% of the park). We found 23 clusters, adding up to 59.6 hectares (1 hectare is a square of 100 m x 100 m, about 1.4 football pitches). The biggest is 13.11 hectares (about 18 football pitches) at -14.085294, 34.877597 ([open in Google Maps](https://www.google.com/maps?q=-14.085294,34.877597)). Together the 23 clusters cover about 83 football pitches. For most of the park, including Nkhudzi Hills, the change was small.
+**What is a "hotspot cluster"?** It is a patch of neighbouring squares that all changed a lot (in the top 1% of the park). We found 23 clusters, adding up to 59.6 hectares (1 hectare is a square of 100 m x 100 m, about 1.4 football pitches). The biggest is 13.11 hectares (about 18 football pitches) at -14.085294, 34.877597 ([open in Google Maps](https://www.google.com/maps?q=-14.085294,34.877597)). Together the 23 clusters cover about 83 football pitches. For most of the park the 2017-to-2025 change was small, but a low 2025 score does not always mean nothing happened (see the Nkhudzi Hills note below).
 
 **Why can land change? Common causes in Malawi:**
 
@@ -29,6 +29,8 @@ Year-by-year view: [maps/lmnp_alphaearth_change_by_year.svg](maps/lmnp_alphaeart
 - Seasonal changes in wetlands, dambos, river mouths and lake level (shorelines move between wet and dry years)
 - New buildings, lodges, roads and paths
 - Natural regrowth or tree planting, which also shows up as change
+
+**Nkhudzi Hills: a low 2025 score can hide earlier change.** The year-by-year chart on the map shows that Nkhudzi Hills moved further from its 2017 state than the park as a whole in 2021 and 2022 (typical spot 0.0537 in 2022, against 0.0401 for the whole park). By 2025 fast-growing scrub, grass and bush had covered the cleared ground, which pulled the Nkhudzi score back down to 0.0213. A satellite snapshot at 10 m sees green vegetation returning, but it cannot tell young regrowth from the mature trees that were lost. This is a concrete example of why satellite screening must always be paired with local knowledge and checks on the ground.
 
 **Important: this is an early-warning map, not proof.** It shows WHERE the land changed, not WHY. A bright spot is a reason to go and look, not evidence that anyone did something wrong. The satellite data has not been checked on the ground.
 
@@ -80,7 +82,7 @@ Base map and place names: land is shown in soft sand, Lake Malawi in pale blue. 
 - Largest year-to-year median step: 2024-2025 (0.0285); smallest: 2022-2023 (0.0141).
 - Hotspot clusters (top 1% of change, at least 0.5 ha): 23 clusters, 59.6 ha in total.
 - Top cluster: 13.11 ha at -14.085294, 34.877597, mean change 0.192, largest yearly step 2017-2018. Next: 5.33 ha, 5.29 ha, 3.79 ha, 3.54 ha.
-- Nkhudzi Hills (analysed 387.17 ha): 2017-2025 median 0.0213, p99 0.0567, none of its pixels above the park p99. Nkhudzi Spit (27.24 ha): median 0.0211, p99 0.0417.
+- Nkhudzi Hills (analysed 387.17 ha): typical change vs 2017 was 0.0435 in 2021 and 0.0537 in 2022 (above the whole-park 0.0324 and 0.0401 in those years), then fell to 0.0213 by 2025 as scrub and bush regrew. 2017-2025 median 0.0213, p99 0.0567; the 2025 snapshot understates the earlier spike. Nkhudzi Spit (27.24 ha): median 0.0211, p99 0.0417.
 
 ## Files in this repository
 
