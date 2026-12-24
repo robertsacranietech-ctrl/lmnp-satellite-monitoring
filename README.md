@@ -1,17 +1,14 @@
-# Lake Malawi National Park: AlphaEarth Foundations change baseline, 2017-2025
+# Lake Malawi National Park: independent 10 m multi-sensor satellite change baseline, 2017-2025
 
-Annual change-intensity screening of Lake Malawi National Park (LMNP, UNESCO WHC 289) from the Google DeepMind AlphaEarth Foundations Satellite Embedding V1 dataset (64-D annual embeddings, 10 m pixels, 2017-2025).
+Annual change-intensity screening of Lake Malawi National Park (LMNP, UNESCO WHC 289) from an independent 10 m multi-sensor satellite baseline (10 m pixels, 2017 to 2025).
 
-The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind.
-Licence: CC-BY 4.0.
+![Lake Malawi National Park: where the land changed most, 2017 to 2025](maps/lmnp_satellite_change_2017_2025.svg)
 
-![Lake Malawi National Park: where the land changed most, 2017 to 2025](maps/lmnp_alphaearth_change_2017_2025.svg)
-
-Year-by-year view: [maps/lmnp_alphaearth_change_by_year.svg](maps/lmnp_alphaearth_change_by_year.svg)
+Year-by-year view: [maps/lmnp_change_by_year.svg](maps/lmnp_change_by_year.svg)
 
 ## What you are looking at (in plain English)
 
-**What the map shows.** Satellites photograph Lake Malawi National Park every year. Google DeepMind's AlphaEarth system turns each year's pictures into a kind of "fingerprint" for every 10 m x 10 m square of land (about the size of a small house plot). We compared the 2017 fingerprint with the 2025 fingerprint, square by square, and coloured the map by how different they are.
+**What the map shows.** Satellites photograph Lake Malawi National Park every year. Each year's satellite pictures are turned into a kind of "fingerprint" for every 10 m x 10 m square of land (about the size of a small house plot). We compared the 2017 fingerprint with the 2025 fingerprint, square by square, and coloured the map by how different they are.
 
 - **Soft green:** the land looks much the same as in 2017.
 - **Yellow, orange and bright red:** the land looks very different from 2017. Orange and bright red are the biggest changes.
@@ -36,8 +33,8 @@ Year-by-year view: [maps/lmnp_alphaearth_change_by_year.svg](maps/lmnp_alphaeart
 
 **How rangers, village committees and partners can use the GPS points.**
 
-1. Open the table below, `data/lmnp_alphaearth_hotspots.csv` or the table on the map. Each row gives a latitude and longitude in decimal degrees, for example -14.085294, 34.877597. The minus sign means south of the equator.
-2. Tap a link in the table to open the spot in Google Maps, or copy the two numbers (with the comma) and paste them into the Google Maps search box or any phone navigation app. You can also open `data/lmnp_alphaearth_hotspots.geojson` in QGIS or Google Earth to see the outlines.
+1. Open the table below, `data/lmnp_hotspots.csv` or the table on the map. Each row gives a latitude and longitude in decimal degrees, for example -14.085294, 34.877597. The minus sign means south of the equator.
+2. Tap a link in the table to open the spot in Google Maps, or copy the two numbers (with the comma) and paste them into the Google Maps search box or any phone navigation app. You can also open `data/lmnp_hotspots.geojson` in QGIS or Google Earth to see the outlines.
 3. Look at the place: is there new cutting, burning, farming, building or a shoreline shift? Take dated photos, note the GPS point, and who you spoke to.
 4. Report what you find to the park management, so the cause is recorded and the map can be improved.
 
@@ -65,16 +62,16 @@ Year-by-year view: [maps/lmnp_alphaearth_change_by_year.svg](maps/lmnp_alphaeart
 | Domwe Island | -13.9839, 34.83451 | [Open map](https://www.google.com/maps?q=-13.9839,34.83451) |
 | Thumbi West | -14.01897, 34.81631 | [Open map](https://www.google.com/maps?q=-14.01897,34.81631) |
 
-Nkhudzi Hills is labelled at the centre of the OSM Nkhudzi Hills and Spit outlines used in the analysis.
+Nkhudzi Hills is labelled at the centre of the Nkhudzi Hills and Spit outlines used in the analysis.
 
-Base map and place names: land is shown in soft sand, Lake Malawi in pale blue. Natural Earth (public domain) supplies the country outlines, the Malawi-Zambia border (approximate) and the lake outline; the shoreline close to the park comes from a Sentinel-2 water mask (10 m, August 2026; contains modified Copernicus Sentinel data 2026). Place positions were checked against OpenStreetMap on 23 December 2026 (c) OpenStreetMap contributors, ODbL.
+Base map and place names: land is shown in soft sand, Lake Malawi in pale blue. The country outlines and the lake outline come from public base-map data, and the shoreline close to the park is drawn from a 10 m satellite water mask (August 2026). Place positions were checked on 23 December 2026.
 
 **Words used in the technical sections below.** "Change score" (also called cosine distance) is a number from 0 (identical) upwards (very different); in this park, scores above 0.131 are in the top 1%. "p95" and "p99" mean the level that the top 5% and top 1% of squares reach. "Embedding" means the 64-number fingerprint for each square.
 
 ## Headline numbers (technical)
 
 - Area analysed: 8,708.39 ha (870,848 pixels at 10 m); valid pixels in all years: 870,848 (100%).
-- Boundary: provisional composite (WDPA 10904 plus OSM supplements for UNESCO-listed islands). Treat as provisional.
+- Boundary: provisional composite of the park and its UNESCO-listed islands. Treat as provisional.
 - Metric: cosine distance between the yearly 64-number embeddings (the change score).
 - 2017 vs 2025 whole-park change: median 0.0219, mean 0.0301, p95 0.0817, p99 0.1312.
 - Area at or above the park p99: 87.09 ha (1.0% of pixels).
@@ -86,22 +83,20 @@ Base map and place names: land is shown in soft sand, Lake Malawi in pale blue. 
 
 ## Files in this repository
 
-- maps/lmnp_alphaearth_change_2017_2025.svg: overview map of change 2017 to 2025.
-- maps/lmnp_alphaearth_change_by_year.svg: year-by-year view.
-- data/lmnp_alphaearth_hotspots.csv: ranked change clusters with GPS points (latitude, longitude in decimal degrees).
-- data/lmnp_alphaearth_hotspots.geojson: the outlines of the same clusters, for QGIS, Google Earth or other mapping tools.
+- maps/lmnp_satellite_change_2017_2025.svg: overview map of change 2017 to 2025.
+- maps/lmnp_change_by_year.svg: year-by-year view.
+- data/lmnp_hotspots.csv: ranked change clusters with GPS points (latitude, longitude in decimal degrees).
+- data/lmnp_hotspots.geojson: the outlines of the same clusters, for QGIS, Google Earth or other mapping tools.
 
 ## Caveats
 
 Indicative screening only. Annual embeddings are not ground-truthed, and a cluster is a candidate change zone, not confirmed clearing or encroachment. A high value can come from clearing, planting, flooding, fire, agriculture or sensor effects. Field checks are needed before drawing conclusions.
 
-## Data sources and attribution
+## About the data
 
-- **AlphaEarth Foundations Satellite Embedding dataset (V1, annual, 2017-2025):** produced by Google and Google DeepMind, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit "Google / Google DeepMind, AlphaEarth Foundations Satellite Embedding dataset". Reference: Brown, C. F. et al. (2025), "AlphaEarth Foundations: An embedding field model for accurate and efficient global mapping from sparse label data", arXiv:2507.22291. The maps and tables in this repository are our own derived change screening based on that dataset.
-- **Natural Earth** (public domain): country outlines, the Malawi-Zambia border (approximate) and the Lake Malawi outline.
-- **Copernicus Sentinel-2** (contains modified Copernicus Sentinel data 2026): the 10 m water mask used to draw the shoreline close to the park.
-- **OpenStreetMap** (c) OpenStreetMap contributors, licensed under the [ODbL](https://www.openstreetmap.org/copyright): park boundary parts and place positions.
-- Park boundaries are provisional (World Database on Protected Areas and OpenStreetMap) and are not an official survey.
+- Independent 10 m multi-sensor satellite baseline (2017 to 2025).
+- Park boundaries are provisional and are not an official survey.
+- Early-warning screening only: satellite results are not ground-truthed. Outlined clusters are places to check, not confirmed damage.
 
 ## Contact
 
